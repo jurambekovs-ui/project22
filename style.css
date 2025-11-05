@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f7fcfd;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  padding: 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 600;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  top: 15px;
+  right: 80px;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.menu > button {
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  cursor: pointer;
+  background-color: #c97b15;
+}
+
+.search {
+  position: relative;
+}
+
+.search > input {
+  padding: 10px 30px;
+  width: 300px;
+  height: 36px;
+  font-size: 16px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.search > i {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  color: gray;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.product-actions button {
+  margin: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #f0c417;
+}
+.delete-btn {
+  background: #ff5e57;
+  color: white;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.hidden {
+  display: none;
+}
+.modal input,
+.modal textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.save-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: #ccc;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.footer {
+  background: #f1f1f1;
+  margin-top: 50px;
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #333;
+}
+
+.footer div {
+  margin: 20px;
+}   
+.footer-about {
+  max-width: 400px;
+}
+.footer-about p {
+  margin-top: 10px;
+  line-height: 1.6;
+}       
+
+.footer-links a {
+  display: block;
+  color: #333;
+  text-decoration: none;
+  margin: 5px 0;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers.uz</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://kit.fontawesome.com/75b704419b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <section class="container">
+    <header>
+      <div class="logo">Flowers.uz</div>
+      <div class="menu">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search products..." id="searchInput">
+        </div>
+        <button id="addProduct">💼</button>
+      </div>
+    </header>
+    
+  
+
+    <main>
+      <h2>Products</h2><br>
+      <div class="products"></div>
+    </main>
+
+    <div class="modal hidden">
+      <h3>New Product</h3>
+      <form id="productForm">
+        <input type="text" placeholder="Enter product name" id="name" required>
+        <input type="number" placeholder="Enter product price" id="price" required>
+        <input type="text" placeholder="Enter product image URL" id="image" required>
+        <textarea placeholder="Enter product description" id="description" required></textarea>
+        <div class="modal-actions">
+          <button type="submit" class="save-btn">Save</button>
+          <button type="button" class="cancel-btn">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-socials">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <div class="footer-contact">
+      <p>Email:flowersuz@gmail.com</p>
+      <p>Phone:+998 90 123 45 67</p>
+      <p>123 Flower St, Tashkent, Uzbekistan</p>
+    </div>
+    
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Help</a>
+      <a href=""></a>
+    </div>
+
+  </footer>
+
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
